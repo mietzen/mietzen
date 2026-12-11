@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">My Stats, Rank: A+</title>
-        <desc id="descId">Total Stars Earned: 501, Total Commits  (last year) : 1520, Total PRs: 854, Total Issues: 339</desc>
+        <desc id="descId">Total Stars Earned: 501, Total Commits  (last year) : 1521, Total PRs: 854, Total Issues: 339</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 31.4107312480717;
+        stroke-dashoffset: 31.409016857509805;
       }
     }
   
